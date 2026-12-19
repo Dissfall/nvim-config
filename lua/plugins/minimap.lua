@@ -1,6 +1,1 @@
-return {
-  "echasnovski/mini.map",
-  version = false,
-  event = "VeryLazy",
-  opts = {},
-}
+return { "nvim-mini/mini.nvim", version = "*" }
